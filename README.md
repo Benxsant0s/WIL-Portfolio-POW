@@ -66,7 +66,4 @@ I am a BSc IT student who completed a WIL placement at Tobb Technologies, a bloc
 | 17 | [2026-10-06](Daily-Log/2026-10-06/README.md) | Deploying the Zonke site with cPanel |
 | 18 | [2026-10-26](Daily-Log/2026-10-26/README.md) | Laravel introduction and Zonke redevelopment direction |
 | 19 | [2026-10-30](Daily-Log/2026-10-30/README.md) | Marketing project proposal: Digital Readiness Check |
-| 20 | [2026-11-20](Daily-Log/2026-11-20/README.md) | Zonke hosting diagnosis and Laravel deployment |
-
-## Contact
-- Email: benedictmonsemvula@outlook.com
+| 20 | [2026-11-20](Daily-Log/2026-11-20/README.md) | Zonke hosting diagnosis and Laravel 
