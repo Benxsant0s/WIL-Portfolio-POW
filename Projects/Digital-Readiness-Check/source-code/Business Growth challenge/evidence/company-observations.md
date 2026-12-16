@@ -32,7 +32,7 @@ Every pillar of the Check connects to something Tobb or Coxygen already sells or
 
 | Observation | Suggested fix |
 |---|---|
-| The WhatsApp number appears in two formats (one without the country code) | Use one format everywhere: [PHONE] |
+| The WhatsApp number appears in two formats (one without the country code) | Use one consistent country-code format |
 | Several email domains (tobb.io addresses on a tobb.co.za site) | Choose a primary contact address and state it consistently |
 | A link to COVID-19 information in the header | Remove or replace with a current resource |
 | A "Free Hosting promotion" banner (a R3,580 saving) with no visible terms | Add terms and an end date, or remove |

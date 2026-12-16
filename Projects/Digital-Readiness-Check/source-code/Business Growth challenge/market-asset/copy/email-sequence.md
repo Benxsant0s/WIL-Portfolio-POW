@@ -23,7 +23,7 @@ If it helps, we offer a free 30-minute review where we walk through your results
 
 Kind regards,
 [Name], Tobb Technologies
-[PHONE] · [EMAIL]
++[PHONE] · [EMAIL]
 
 ---
 

@@ -1,6 +1,6 @@
 # WIL Final Report
 
-**Student:** Portfolio author · **Placement:** Tobb Technologies · **Supervisor:** Placement supervisor (CTO) and WIL facilitator
+**Placement:** Tobb Technologies
 **Period:** 3 August 2026 to 30 October 2026 
 
 ## Summary

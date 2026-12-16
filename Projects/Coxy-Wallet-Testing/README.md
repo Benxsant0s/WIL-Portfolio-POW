@@ -5,7 +5,7 @@ A usability and functionality test of the **Coxygen Global University** website 
 | | |
 |---|---|
 | **Website tested** | Coxygen Global University |
-| **Testers** | Portfolio tester 1, Portfolio tester 2, Portfolio author |
+| **Testers** | Portfolio testing team |
 | **Date** | 21/08/2026 |
 | **Module** | WIL/IE |
 
@@ -188,6 +188,3 @@ Fixing these problems would improve usability, accessibility and the overall use
 
 ## Authors
 
-- Portfolio tester 1
-- Portfolio tester 2
-- Portfolio author

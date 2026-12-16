@@ -44,7 +44,7 @@
 
 - Take the check: [CHECK_URL]
 - Join the next Readiness Clinic: [link]
-- Talk to Tobb: [PHONE] · [EMAIL]
+- Contact: [PHONE] · [EMAIL]
 
 ## Appendix
 

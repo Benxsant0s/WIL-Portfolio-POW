@@ -23,7 +23,7 @@ Features:
 - Six pillars, 24 questions, one pillar per screen, with a progress bar.
 - Instant score out of 100, maturity band, radar chart and per-pillar bars.
 - Three quick wins and the Tobb service codes and Coxygen learning paths that match the weakest pillars.
-- Share via WhatsApp ([PHONE]) or email ([EMAIL]), copy a text summary, or print or save as PDF.
+- Share via the configured WhatsApp link or email address, copy a text summary, or print or save as PDF.
 - Light and dark mode, keyboard accessible, works on phones.
 
 ## Privacy by design

@@ -119,7 +119,7 @@ data/                               SQLite database lives here
 
 | Name | Role |
 |---|---|
-| Benedict | Backend |
+| Portfolio contributor | Backend |
 | Kamo | Database |
 | Vanessa | User interface |
 

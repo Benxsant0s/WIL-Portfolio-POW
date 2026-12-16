@@ -52,7 +52,7 @@ Under a conservative base case, twelve months of operation would produce roughly
 
 Based on the public site [1]:
 
-- **History:** operating since 2006, formerly known as Now IT Wiz, founded by Placement supervisor. Directors and key shareholders are three women, two of whom are IT graduates.
+- **History:** operating since 2006, formerly known as Now IT Wiz. Directors and key shareholders are three women, two of whom are IT graduates.
 - **Mission:** to bridge the digital divide through quality, affordable and sustainable IT services and products. Core values include customer focus, reducing unemployment, quality products and empowering women in IT.
 - **Services:** IT consulting and software engineering (e-commerce, learning management, CRM, ERP, project management, inventory and database systems, mobile and Windows apps), websites and domain registration, hosting, cloud storage and backups, SEO and web support, networking and hardware, onsite training, and process design and integration.
 - **Way of working:** a lightweight Agile approach, open-source tools, design patterns and test-driven development. Tobb hosts and supports what it builds, and uses escrow for remote clients.

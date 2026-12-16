@@ -152,8 +152,8 @@ const low=ps.map((v,i)=>[v,i]).filter(x=>x[0]<60).sort((a,b)=>a[0]-b[0]).slice(0
 $("svcs").innerHTML=low.length?low.map(([v,i])=>`<div class="panel"><h3>${P[i].n} (${v}/100)</h3><div class="svc">${P[i].s.map(s=>`<span class="tag">${s}</span>`).join("")}</div></div>`).join(""):`<div class="panel">No pillar scored below 60. Ask Tobb about optimisation, integration and support plans.</div>`;
 const org=$("org").value.trim()||"(not given)";
 summary=`Tobb Digital Readiness Check\nOrganisation: ${org} (${$("sector").value})\nOverall: ${tot}/100 - ${b[1]}\n`+P.map((p,i)=>`${p.n}: ${ps[i]}`).join("\n")+`\nQuick wins:\n`+(wins.length?wins.map((w,k)=>`${k+1}. ${w.f}`).join("\n"):"None - top scores throughout")+`\nI would like a free 30-minute review.`;
-$("wa").href="https://wa.me/[PHONE]?text="+encodeURIComponent(summary);
-$("mail").href="mailto:[EMAIL]?subject="+encodeURIComponent("Digital Readiness Check results: "+org)+"&body="+encodeURIComponent(summary);
+$("wa").href="#";
+$("mail").href="mailto:contact@example.com?subject="+encodeURIComponent("Digital Readiness Check results: "+org)+"&body="+encodeURIComponent(summary);
 show("result");$("result").focus()}
 $("copy").onclick=async()=>{try{await navigator.clipboard.writeText(summary);$("copy").textContent="Copied"}catch(e){$("copy").textContent="Copy failed"}};
 function radar(v){const cx=210,cy=170,R=110,n=v.length;const pt=(i,r)=>{const a=-Math.PI/2+i*2*Math.PI/n;return[cx+r*Math.cos(a),cy+r*Math.sin(a)]};let s="";
